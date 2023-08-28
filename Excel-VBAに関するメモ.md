@@ -147,4 +147,24 @@ End If
 ``` vb
 
 Dim openFile As Object
-``
+```
+
+### セルのテキストから取り消し線を除いたテキストを取得する
+
+``` vb
+Function removeStrikeThroughCharacters(r As Range)
+  Dim i as Long
+  Dim returnText As String
+  returnText = “”
+
+  If r.Characters Is Nothing Then
+  Else
+    For i = 1 To Len(r.Value)
+      If r.Characters(i, 1).Font.Strikethrough = False Then
+        returnText = returnText & Mid(r.Value, i, 1)
+      End If
+    Next
+  End if
+  removeStrikeThroughCharacters = returnText
+End Function
+```
