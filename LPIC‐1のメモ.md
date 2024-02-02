@@ -1,4 +1,5 @@
 メモしておきたいコマンドや、設定ファイルのフルパスなどをまとめる。
+（viエディタ、ファイルシステム、rpm/yumなどのパッケージ管理、XWindow、プリンタ周り）
 
 #### 特別なシェル変数（PS1, PS2)
 - PS1 … コマンドプロンプト（コマンド入力部の左側に出ている名前とかホスト名のフォーマット）
@@ -74,6 +75,8 @@
 |/var/log/messages|カーネルやデーモンからのメッセージなどのシステムのほとんどのメッセージを記録しているファイル|
 |/etc/cups/printers.conf|プリントサービスCUPSに関する設定を記述するファイル|
 |/etc/services|サービス・ポートに関する内容を記述|
+|/etc/resolv.conf|DNSに関する情報を記述|
+|/var/log/wtmp|最近ログインしたユーザのリスト（lastコマンドで表示）|
 
 #### その他
 
@@ -116,7 +119,7 @@
 |top|プロセスの情報を周期的にリアルタイムで表示（1行目はuptimeと同じ）|
 |uptime|現在時刻、システム起動からの時間、システム上にいるユーザ数、システムの平均負荷を表示|
 |w|ログインしている人とその人がしていることを表示|
-|||
+|lsof|プロセスによってオープンされているファイルの一覧を表示する|
 
 #### ユーザ管理
 
@@ -163,7 +166,16 @@
 |netstat|TCP/UDPのサービスポートの状態、UNIXドメインソケットの状態、ルーティング情報などを表示|
 |ping [-c 送信パケット個数] [-i 送信間隔]|ICMPプロトコルを使用し、IPアドレスレベルでの疎通確認を行う|
 |traceroute|IPパケットが最終的な宛先ホストにたどり着くまでの経路をトレースして表示|
+|tracepath|tracerouteの下位互換。機能が少ない|
+|ifconfig|ネットワークインターフェイスに関する確認・設定を行う|
+|nmcli|NetworkManagerの制御を行うコマンドラインツール|
+|hostname ホスト名|ホスト名を変更する|
+|||
 
+#### ipコマンドとrouteコマンド
+
+|route del default ゲートウェイ [インタフェース名]|デフォルトルートのエントリを削除する|
+|route del default|デフォルトルートのエントリを削除する|
 
 
 
@@ -185,12 +197,16 @@
 |ACPI|Advanced Configuration and Power Interface|
 |CUPS|Common Unix Printing System|
 |PPD|Postscript Printer Description|
+|MTA|Mail Transfer Agent|
+|MDA|Mail Delivery Agent|
+|MUA|Mail User Agent|
 
 #### デーモン
 
 |-|-|
 |acpid|ACPIイベント（電源に関するイベント）の処理を行う|
 |systemd-logind|systemdを採用したシステムでACPIイベントの処理を行う|
+|xinetd|ネットワークからのリクエストの受け付ける|
 
 #### bash環境の設定情報の読み込み順
 
