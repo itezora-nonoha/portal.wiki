@@ -25,10 +25,12 @@ for i in `tree -if --charset=C /home/user/ | grep .csv`; do echo ----- $i -----;
 
 ### 文字コードの置換
 
+#### SHIFT-JIS → UTF-8
 ``` sh
 iconv -f cp932 -t utf-8 data_sjis.csv -o data.csv
 ```
 
+#### UTF-8　→　SHIFT-JIS 
 ``` sh
 iconv -f utf-8 -t cp932 data.csv -o data_sjis.csv
 ```
