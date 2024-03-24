@@ -11,7 +11,7 @@
 |ディスプレイマネージャ|gdm|kdm, sddm|xdm
 |ウィンドウマネージャ|metacity, mutter|kwin|twm
 
-#### XWindowに関するコマンド
+### XWindowに関するコマンド
 
 |コマンド|説明|
 |-|-|
