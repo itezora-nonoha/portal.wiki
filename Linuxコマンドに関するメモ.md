@@ -4,12 +4,6 @@
 for i in `ls /home/data/data_*.csv`; do cp -a $i `echo $i | sed “s/beforetxt/aftertxt/g”`; done
 ```
 
-### 直近3分に更新されたファイルの一覧を取得する
-
-``` sh
-find . -type f -mmin -3
-```
-
 ### 直前のコマンドの返り値を取得して表示
 
 ``` sh
