@@ -48,10 +48,10 @@ getent passwd
 ### 特定ユーザの「アカウント失効日」を変更する
 
 ``` sh
-usermod -e
+usermod -e 2024-12-31 user_name
 ```
 
 ``` sh
-chage
+chage -E 2024-12-31 user_name
 ```
 
