@@ -75,5 +75,7 @@ chsh -s /sbin/nologin user_name
 
 ### アカウントのログインを禁止する
 
-- `/etc/passwd`の第二フィールドに`*`か`!`を指定する
+- 下記のどちらか。
+  - `/etc/passwd`の第二フィールドに`*`か`!`を指定する
+  - `usermod -L user_name`または`passwd -l user_name`を実行する
 
