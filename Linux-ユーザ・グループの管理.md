@@ -55,3 +55,22 @@ usermod -e 2024-12-31 user_name
 chage -E 2024-12-31 user_name
 ```
 
+
+### 特定ユーザの「アカウント失効日」および「パスワード有効期限」を表示する
+``` sh
+chage -l user_name
+```
+
+### アカウント自体は有効のままとするが、対話的なログインを無効にする
+
+`usermod -s`または`chsh -s`を用い、ログインシェルを`/bin/false`または`/sbin/nologin`に変更する
+
+``` sh
+usermod -s /bin/false user_name
+```
+
+``` sh
+chsh -s /sbin/nologin user_name
+```
+
+
