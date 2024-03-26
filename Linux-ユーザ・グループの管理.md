@@ -63,7 +63,7 @@ chage -l user_name
 
 ### アカウント自体は有効のままとするが、対話的なログインを無効にする
 
-`usermod -s`または`chsh -s`を用い、ログインシェルを`/bin/false`または`/sbin/nologin`に変更する
+- `usermod -s`または`chsh -s`を用い、ログインシェルを`/bin/false`または`/sbin/nologin`に変更する
 
 ``` sh
 usermod -s /bin/false user_name
@@ -73,4 +73,7 @@ usermod -s /bin/false user_name
 chsh -s /sbin/nologin user_name
 ```
 
+### アカウントのログインを禁止する
+
+- `/etc/passwd`の第二フィールドに`*`か`!`を指定する
 
