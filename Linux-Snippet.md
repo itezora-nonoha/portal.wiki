@@ -1,7 +1,12 @@
-### ファイルを一括でリネームする
+### ファイル名を変更しながら複製する
 
 ``` sh
 for i in `ls /home/data/data_*.csv`; do cp -a $i `echo $i | sed “s/beforetxt/aftertxt/g”`; done
+```
+
+### ファイル名を一括変更する
+``` sh
+for i in `tree -if /home/data/data_*.csv`; do rename before_name after_name $i; done
 ```
 
 ### 直前のコマンドの返り値を取得して表示
@@ -9,7 +14,6 @@ for i in `ls /home/data/data_*.csv`; do cp -a $i `echo $i | sed “s/beforetxt/a
 ``` sh
 echo $?
 ```
-
 
 ### ファイルを指定行数で分割する
 
@@ -38,4 +42,11 @@ iconv -f cp932 -t utf-8 data_sjis.csv -o data.csv
 #### UTF-8　→　SHIFT-JIS 
 ``` sh
 iconv -f utf-8 -t cp932 data.csv -o data_sjis.csv
+```
+
+### 条件に一致するディレクトリ内の複数ファイルについて、ファイル内容を取得し、区切り線を入れながら新しいファイルとして出力する
+
+``` sh
+for dir in `find NUMBER* -maxdepth 0 -type d` do echo > ./$dir/new_file_name_$dir.log; for i in `tree -if /log_directory/$dir/ | grep .log`; do echo -------- $i -------- >> ./$dir/new_file_name_$dir.log; cat $i | grep -e WARNING: -e ERROR: >> new_file_name_$dir.log; echo >> new_file_name_$dir.log; done; done;
+
 ```
