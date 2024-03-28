@@ -29,5 +29,21 @@
 
 ## ipコマンドとrouteコマンド
 
+
+|内容|ifconfigコマンド/routeコマンド|ipコマンド|
+|ネットワークインタフェーズをupにする||ip link set up dev eth0|
+|ネットワークインタフェーズをdownにする||ip link set down dev eth0|
+|ネットワークインターフェースのIPアドレスの追加||ip addr add 172.16.0.2/16 dev eth0|
+|ネットワークインターフェースのIPアドレスの追加||ip addr del 172.16.0.2/16 dev eth0|
+|ネットワークインタフェースのIPアドレスを表示||ip addr show eth0|
+|ルーティングテーブルの表示|route||
+|ルーティングテーブルのエントリの追加|route add -net 172.17.0.0 netmask 255.255.0.0 gw 172.16.255.254|ip route add 172.17.0.0/16 via 172.16.255.254|
+|ルーティングテーブルのエントリの追加||ip route del 172.17.0.0/16 via 172.16.255.254|
+|デフォルトルートのエントリの追加||ip route add default via 172.16.255.254|
+|デフォルトルートのエントリの追加||ip route del default|
+|受信/送信パケット数および受信/送信バイト数を表示する|ifconfig eth0|ip -s link show dev eth0|
+
+> 「netstat -nr」や「route -n」を実行した際にDestinationに0.0.0.0が表示されているエントリが「デフォルトルート」である。
+
 |route del default ゲートウェイ [インタフェース名]|デフォルトルートのエントリを削除する|
 |route del default|デフォルトルートのエントリを削除する|
