@@ -1,0 +1,25 @@
+
+関数名について、ガイドでは英大文字となっているが英小文字で記述しても問題なく動作する。
+
+### 文字列操作
+
+|関数|関数の概要|返り値|引数|
+|-|-|-|-|
+|[CAT関数](https://documentation.sas.com/doc/ja/pgmsascdc/v_052/ds2ref/n0somj6dsx2dmkn1vqjabhvt6nv4.htm)|文字列を結合|string|`CAT(文字列1, 文字列2, ...)`|
+|[FIND関数](https://documentation.sas.com/doc/ja/pgmsascdc/v_052/ds2ref/n1v0tzf4xq363mn15mnppqtk2zti.htm)|部分文字列を検索|double|`FIND(文字列, 検索文字列, (省略可)開始位置)`|
+|[TRANSTRN関数](https://documentation.sas.com/doc/ja/pgmsascdc/v_052/ds2ref/p04zd4tk5ar3p1n1qnuy7xx8hjvu.htm)|文字列を置換|char|`TRANSTRN(元の文字列, 検索文字列, 置換先文字列)`|
+|[SUBSTRN関数](https://documentation.sas.com/doc/ja/pgmsascdc/v_052/ds2ref/p1j2tg0wxxvfhcn1ood3eijiwv6r.htm)|文字列を切り出す|char|`SUBSTRN(文字列, 開始位置, 長さ)`
+
+### 数値計算
+
+|関数|関数の概要|返り値|引数|
+|-|-|-|-|
+|[SUM関数](https://documentation.sas.com/doc/ja/pgmsascdc/v_052/ds2ref/p1gx49uqv8fv68n1vtjx2erav0tz.htm)|合計を取る|(引数に依る)|`SUM(合計対象1, 合計対象2, ...)`|
+|[LOG関数](https://documentation.sas.com/doc/ja/pgmsascdc/v_052/ds2ref/n0hamnrj2doddtn13dd6oc92fg0u.htm)|自然対数を計算|double|`log(対数を取りたい正の数値)`|
+
+### データグリッドの操作
+
+|関数|関数の概要|返り値|引数|
+|-|-|-|-|
+|[DATAGRID_GET関数](https://documentation.sas.com/doc/ja/edmcdc/v_047/edmdatagrids/n04ham6nlknk8ln17nuk76nue4vw.htm)|データグリッドから値を取得|string|`datagrid_get(データグリッド変数, '取得したい列名', 取得したい行番号)`|
+|[DATAGRID_SET関数](https://documentation.sas.com/doc/ja/edmcdc/v_047/edmdatagrids/p0danjcrv2wxttn1isg5kq69rcb2.htm)|データグリッドに値を設定する|数値型|`datagrid_set(データグリッド変数, '設定したい列名', 設定したい行番号, 設定したい値)`|
