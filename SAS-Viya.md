@@ -1,5 +1,15 @@
+## その他リンク
 
-関数名について、ガイドでは英大文字となっているが英小文字で記述しても問題なく動作する。
+|概要|リンク|
+|-|-|
+|Pythonコードファイルについて|[Pythonコードファイル - SAS Intelligent Decisioning](https://documentation.sas.com/doc/ja/edmcdc/v_047/edmug/n04vfc1flrz8jsn1o5jblnbgx6i3.htm)|
+|DS2言語におけるnullおよび欠損値の処理について|[DS2によるnullおよびSAS欠損値の処理方法 - SAS Viya Platform Programming](https://documentation.sas.com/doc/ja/pgmsascdc/v_052/ds2pg/n19ec5j2guhvrrn1w53nlti9aten.htm)|
+|datagridパッケージの概要|[Using the Datagrid Package - SAS Viya Platform Programming](https://documentation.sas.com/doc/ja/pgmsascdc/v_052/ds2pg/n1vcyhfhq2l0p4n1x3ggi7i6g0aa.htm#p03w47hvyb6753n1tefly13hjazf)|
+|httpパッケージの概要|[Using the HTTP Package - SAS Viya Platform Programming](https://documentation.sas.com/doc/ja/pgmsascdc/v_052/ds2pg/n1vcyhfhq2l0p4n1x3ggi7i6g0aa.htm#n0tay4njptq0ywn1lh43a6fmo7ir)|
+|jsonパッケージの概要|[Using the JSON Package - SAS Viya Platform Programming](https://documentation.sas.com/doc/ja/pgmsascdc/v_052/ds2pg/n1vcyhfhq2l0p4n1x3ggi7i6g0aa.htm#n01ivvcmauuzh8n1e61zov8aeta3)|
+
+## よく使うDS2コードの関数
+> 💡 関数名について、ガイドでは英大文字となっているが英小文字で記述しても問題なく動作する。
 
 ### 文字列操作
 
@@ -24,7 +34,7 @@
 |[MISSING関数](https://documentation.sas.com/doc/ja/pgmsascdc/v_052/ds2ref/p0lok2xwfrbw8ln1n9bnbci2euuq.htm)|欠損値だったら1、そうでなければ0を返す|integer|`missing(チェックしたい値)`|
 |[NULL関数](https://documentation.sas.com/doc/ja/pgmsascdc/v_052/ds2ref/p029q47a9bpklkn1esldr24qfw9l.htm)|null値だったら1、そうでなければ0を返す|integer|`null(チェックしたい値)`|
 
-#### 正規表現
+### 正規表現
 
 |関数|関数の概要|返り値|引数|
 |-|-|-|-|
@@ -32,7 +42,7 @@
 |[PRXMATCH関数](https://documentation.sas.com/doc/ja/pgmsascdc/v_052/ds2ref/p0m49np18q0pdxn1laab98pazajo.htm)|正規表現で位置を検索|integer|`prxmatch(コンパイル済みの正規表現パターン, 検索対象文字列)`|
 |[PRXCHANGE関数](https://documentation.sas.com/doc/ja/pgmsascdc/v_052/ds2ref/p1jpfpfp9qw3ron1501s0x5lpjw9.htm)|正規表現で文字列を置換する|char|`prxchange(コンパイル済みの正規表現パターン, 置換回数(-1を指定すると末尾まで置換), 置換文字列)`|
 
-#### データグリッドの操作
+### データグリッドの操作
 
 |関数|関数の概要|返り値|引数|
 |-|-|-|-|
