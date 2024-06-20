@@ -24,7 +24,15 @@
 |[MISSING関数](https://documentation.sas.com/doc/ja/pgmsascdc/v_052/ds2ref/p0lok2xwfrbw8ln1n9bnbci2euuq.htm)|欠損値だったら1、そうでなければ0を返す|integer|`missing(チェックしたい値)`|
 |[NULL関数](https://documentation.sas.com/doc/ja/pgmsascdc/v_052/ds2ref/p029q47a9bpklkn1esldr24qfw9l.htm)|null値だったら1、そうでなければ0を返す|integer|`null(チェックしたい値)`|
 
-### データグリッドの操作
+#### 正規表現
+
+|関数|関数の概要|返り値|引数|
+|-|-|-|-|
+|[PRXPARSE関数](https://documentation.sas.com/doc/ja/pgmsascdc/v_052/ds2ref/p11e5tc3fns4fvn1w3u6cp3urlq5.htm)|正規表現パターンをコンパイルする|integer|`prxparse('正規表現パターン')`|
+|[PRXMATCH関数](https://documentation.sas.com/doc/ja/pgmsascdc/v_052/ds2ref/p0m49np18q0pdxn1laab98pazajo.htm)|正規表現で位置を検索|integer|`prxmatch(コンパイル済みの正規表現パターン, 検索対象文字列)`|
+|[PRXCHANGE関数](https://documentation.sas.com/doc/ja/pgmsascdc/v_052/ds2ref/p1jpfpfp9qw3ron1501s0x5lpjw9.htm)|正規表現で文字列を置換する|char|`prxchange(コンパイル済みの正規表現パターン, 置換回数(-1を指定すると末尾まで置換), 置換文字列)`|
+
+#### データグリッドの操作
 
 |関数|関数の概要|返り値|引数|
 |-|-|-|-|
