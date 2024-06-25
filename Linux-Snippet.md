@@ -31,15 +31,28 @@ fgrepコマンドを使用する。
 for i in `tree -if --charset=C /home/user/ | grep .csv`; do echo ----- $i -----; rename before_text after_text $i; done 
 ```
 > -i ... 階層構造をなくす / -f ... フルパスで表示する / --charset=C ... 罫線の文字化けを回避する
+## sedコマンド
 
-### 文字コードの置換
+### 改行文字の置換（CRLF → LF）
 
-#### SHIFT-JIS → UTF-8
+``` sh
+sed -i 's/¥r//g' [置換したいファイル]
+```
+
+### 改行文字の置換（LF → CRLF）
+
+``` sh
+sed -i 's/$/¥r/g' [置換したいファイル]
+```
+
+### 文字コードの置換（SHIFT-JIS → UTF-8）
+
 ``` sh
 iconv -f cp932 -t utf-8 data_sjis.csv -o data.csv
 ```
 
-#### UTF-8　→　SHIFT-JIS 
+### 文字コードの置換（UTF-8　→　SHIFT-JIS）
+
 ``` sh
 iconv -f utf-8 -t cp932 data.csv -o data_sjis.csv
 ```
