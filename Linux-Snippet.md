@@ -31,7 +31,6 @@ fgrepコマンドを使用する。
 for i in `tree -if --charset=C /home/user/ | grep .csv`; do echo ----- $i -----; rename before_text after_text $i; done 
 ```
 > -i ... 階層構造をなくす / -f ... フルパスで表示する / --charset=C ... 罫線の文字化けを回避する
-## sedコマンド
 
 ### 改行文字の置換（CRLF → LF）
 
